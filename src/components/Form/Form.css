@@ -1,0 +1,23 @@
+.form {
+    background: #fff;
+    border-radius: 0.25rem;
+    padding: 1rem 1.5rem;
+    box-shadow: 0 1px 10px rgba(0, 0, 0, 0.2);
+}
+.form__header {
+    margin: 0 0 1rem 0;
+}
+
+.form__submit {
+    display: block;
+    cursor: pointer;
+    width: 100%;
+    border: none;
+    padding: 0.5rem;
+    border-radius: 0.25rem;
+}
+
+.form__error-msg {
+    color: red;
+    position: absolute;
+}

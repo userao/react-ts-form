@@ -1,0 +1,9 @@
+.nav__button {
+    cursor: pointer;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.25rem;
+    margin-inline: 0.5rem;
+    background: #959595;
+    color: #fff;
+}
